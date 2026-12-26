@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>声序隐私政策</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#20201f;--quiet:#625f59;--edge:#dedbd3;--accent:#b23c0c;--tone:#ff6a2b}
+body{margin:0;background:#f8f7f3;color:var(--ink);font:16px/1.76 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main,footer{width:min(100% - 36px,760px);margin:auto}
+header,nav,.mark,footer{display:flex;align-items:center;gap:18px}
+header,footer{justify-content:space-between;flex-wrap:wrap}
+header{padding:23px 0;border-bottom:1px solid var(--edge)}
+.mark{font-size:22px;font-weight:740;gap:9px;letter-spacing:.05em}
+.mark svg{width:36px;height:36px}
+a{color:var(--accent);text-underline-offset:4px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--tone);outline-offset:4px}
+nav a{padding:7px 0;font-size:15px;text-decoration:none;color:var(--quiet)}
+nav a[aria-current]{font-weight:650;color:var(--ink);box-shadow:inset 0 -3px var(--tone)}
+main{padding:44px 0 34px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(31px,5vw,44px);line-height:1.26;letter-spacing:-.025em}
+h2{margin:30px 0 9px;font-size:21px;line-height:1.45}
+p{margin-bottom:12px;overflow-wrap:anywhere}
+.lead{margin:11px 0 30px;font-size:17px;color:var(--quiet)}
+section{border-top:1px solid var(--edge);padding:20px 0 15px}
+section h2{margin:0 0 12px}
+details{border-top:1px solid var(--edge)}
+summary{font-weight:640;padding:16px 0;cursor:pointer}
+summary::marker{color:var(--accent)}
+details p{padding:0 0 8px;color:var(--quiet)}
+.contact{margin-top:29px;background:#252523;color:#fff;padding:23px 25px;border-radius:17px}
+.contact h2{font-size:20px;margin:0 0 9px}
+.contact p{margin:6px 0 0;color:#eceae4}
+.contact a{color:#ffb185}
+footer{padding:20px 0 34px;border-top:1px solid var(--edge);font-size:14px;color:var(--quiet)}
+footer span{overflow-wrap:anywhere;max-width:100%}
+@media(max-width:380px){header,nav{gap:12px}header{align-items:flex-start;flex-direction:column}.mark{font-size:17px}nav a{font-size:14px}.contact{padding:18px}}
+@media print{nav,footer{display:none}.contact,.contact p,.contact a{background:#fff;color:#111}}
+</style>
+</head>
+<body>
+<header>
+<div class="mark"><svg aria-hidden="true" viewBox="0 0 40 40">
+<rect width="40" height="40" rx="10" fill="#202123"/>
+<path d="M7 17v6m6-11v16m7-22v28m7-22v16m6-11v6" stroke="#ff732f" fill="none" stroke-width="3" stroke-linecap="round"/>
+<path d="M17 14l10 6-10 6Z" fill="#fff"/></svg>声序主持助手</div>
+<nav aria-label="页面导航"><a href="index.html">使用支持</a><a href="privacy.html" aria-current="page">隐私政策</a></nav>
+</header>
+<main>
+<h1>声序隐私政策</h1>
+<p class="lead">适用于声序主持助手 iPhone 版 1.2.1 · 2026 年 12 月 26 日更新</p>
+<h2>一、使用范围</h2>
+<p>你可以在手机上独立编写、排练和阅读主持稿，无需注册。此版本不接入开发者的云服务、广告或第三方统计服务，不跟踪你在其他应用或网站的活动。使用这些功能时，声序不会把你的稿件、录音或配对信息发送给开发者。</p>
+<h2>二、本机数据</h2>
+<p>场次、台词、配乐标记和阅读偏好保存在本机。应用会在本机保存稿件的恢复副本，并可能缓存配对电脑发来的场次和阅读进度，供断线时查看。部分数据可能随系统设置纳入设备备份。配对凭据保存在本机钥匙串中。</p>
+<h2>三、可选权限</h2>
+<p>相机仅用于识别电脑上的配对二维码。声序不保存扫码画面。你也可以手动输入配对链接。</p>
+<p>麦克风和语音识别用于你主动开启的语音功能。声序只在支持的设备上使用本机语音识别，不保存或上传录音。识别结果仅用于匹配当前朗读位置，你也可以手动翻稿。</p>
+<p>本地网络权限用于连接你指定的声序电脑端。拒绝授权后仍可使用本机稿件。</p>
+<p>当你从“文件”选择配乐时，声序读取所选文件，记录文件名、时长和用于匹配的内容标识，不留存音频副本，也不把音频上传给开发者。若文件来自在线文件提供方，系统可能需要先下载该文件。</p>
+<h2>四、局域网联动</h2>
+<p>配对后，手机和电脑可在局域网内交换场次、台词、配乐标记、播放状态和操作指令。电脑可将场次同步给其他已配对的设备。若使用电脑端辅助改稿，相关内容会发送给配对电脑，后续处理取决于电脑端配置。使用内置 AI 改稿时，模型在配对电脑本机运行。</p>
+<p>局域网连接使用未加密的 HTTP 和 WebSocket。请只连接可信电脑和受控的网络，避免在公共无线网络中传输敏感信息。应用可能在重新打开时尝试连接上次配对的电脑。</p>
+<h2>五、管理和删除</h2>
+<p>在首页场次菜单中可删除本机场次，在设置中可清除离线缓存。使用断开并忘记电脑的功能可清除本机配对凭据。删除本机内容不会移除电脑、其他设备或系统备份中的副本，请在相应设备或备份服务中另行管理。你可以随时在 iPhone 的系统设置中调整权限。</p>
+<h2>六、联系方式</h2>
+<p>如有隐私问题，请通过 App Store 产品页的“App 支持”查看开发者联系方式。联系时请勿附上配对链接、密钥或包含他人隐私的完整稿件。你主动发邮件时，开发者会收到你的邮件地址和你提供的内容，用于处理你提出的问题。你可以来信要求删除相关往来记录。</p>
+<aside class="contact" aria-label="联系方式">
+<h2>联系支持</h2>
+<p>耿麒 · <a href="mailto:512122612@qq.com">512122612@qq.com</a></p>
+<p>反馈问题时，请说明 iPhone 机型、系统和声序版本，以及遇到问题的步骤。请勿发送配对信息、私人稿件或录音。</p>
+</aside>
+</main>
+<footer><span>耿麒</span><span>声序主持助手 · iPhone 1.2.1</span></footer>
+</body>
+</html>
